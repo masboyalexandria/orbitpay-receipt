@@ -1,0 +1,32 @@
+{
+  "intent": {
+    "v": 1,
+    "service": "metered-api:/v1/summarize",
+    "amountXlm": "0.2500000",
+    "recipient": "GDZV62TVAQJOMRK7JERMIKGQKDQ7XP7JGOHWMCFTDJTJBVZRJUQRD6FS",
+    "payer": "GDT2EGXEB5GA3T76A5RKHEXKWYVLNQ2QQPDQOL25GR5NPHJZ3L45O6VJ",
+    "nonce": "05edd1118af17beba64cd6e92f01e477",
+    "issuedAt": 1797989713,
+    "expiresAt": 1797990613,
+    "intentHash": "71789366b0f3587f5e5d51e9d4af4730e374acae374e4e71812215cd67cd8b6e"
+  },
+  "verdict": {
+    "ok": true,
+    "verdict": "PAID_AND_BOUND",
+    "checks": {
+      "intentHashValid": true,
+      "txSuccessful": true,
+      "memoBindsIntent": true,
+      "hasPayment": true,
+      "assetIsNativeXlm": true,
+      "amountMatches": true,
+      "recipientMatches": true,
+      "payerMatches": true,
+      "paidBeforeExpiry": true,
+      "paidAfterIssue": true
+    },
+    "txHash": "2046450efdb6f1fde7fc7ae19e7a9ecdb891d5a959a2d784d0a74b279d2bf447",
+    "paidAt": "2026-12-23T01:35:17Z"
+  },
+  "explorer": "https://stellar.expert/explorer/testnet/tx/2046450efdb6f1fde7fc7ae19e7a9ecdb891d5a959a2d784d0a74b279d2bf447"
+}

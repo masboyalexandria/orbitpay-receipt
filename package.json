@@ -1,0 +1,22 @@
+{
+  "name": "orbitpay-receipt",
+  "version": "1.0.0",
+  "description": "Agent payments on Stellar testnet with verifiable, intent-bound receipts",
+  "main": "index.js",
+  "directories": {
+    "example": "examples",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/demo.js",
+    "verify": "node src/verify-cli.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  }
+}
